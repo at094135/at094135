@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>For Rainy — A Little Surprise ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg1: radial-gradient(circle at 10% 10%, #fff8fb 0%, #fff3ff 30%, #fffaf6 100%);
+    --rose: #ff3b6b;
+    --deep: #4a1620;
+    --gold: #ffd166;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:var(--bg1); color:#241517; -webkit-font-smoothing:antialiased;}
+  .stage{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px;
+  }
+
+  .card{
+    width:100%;
+    max-width:980px;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:28px;
+    align-items:center;
+    background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(255,250,252,0.96));
+    border-radius:24px;
+    padding:32px;
+    box-shadow: 0 24px 60px rgba(74,22,32,0.08);
+    position:relative;
+    overflow:visible;
+  }
+
+  /* left visual */
+  .left{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .bouquet{
+    width:86%;
+    max-width:360px;
+    transform-origin:center;
+    transition: transform 0.9s cubic-bezier(.2,.9,.2,1);
+    filter: drop-shadow(0 18px 40px rgba(74,22,32,0.08));
+    border-radius:14px;
+  }
+  /* right text */
+  .right{padding:6px 8px;}
+  h1{
+    margin:0 0 6px 0;
+    font-family:'Playfair Display', serif;
+    font-size:44px;
+    color:var(--deep);
+    line-height:1;
+  }
+  .small{
+    display:inline-block;
+    font-size:14px;
+    color:#6b3b43;
+    margin-bottom:12px;
+  }
+  p.lead{
+    margin:12px 0 18px 0;
+    font-size:17px;
+    color:#402a2d;
+    line-height:1.6;
+  }
+  .signature{font-weight:600;color:var(--rose);}
+
+  /* exotic accent */
+  .ribbon{
+    background: linear-gradient(90deg,#ffb7d0,#ff7aa2);
+    padding:8px 12px;
+    border-radius:999px;
+    display:inline-block;
+    color:white;
+    font-weight:700;
+    box-shadow: 0 8px 20px rgba(255,122,138,0.12);
+  }
+
+  /* subtle floating hearts/petals */
+  .float-layer{pointer-events:none; position:absolute; inset:0; overflow:hidden; z-index:8;}
+  .float{
+    position:absolute; top:-10vh; width:20px; height:20px; opacity:0.9;
+    transform-origin:center; border-radius:50% 40% 50% 40% / 60% 60% 40% 40%;
+    animation: drift linear infinite;
+  }
+  @keyframes drift { to{ transform: translateY(120vh) rotate(420deg) scale(.9);} }
+
+  /* CTA / download note */
+  .note{font-size:13px;color:#6b3b43;margin-top:10px;}
+
+  /* heart bloom */
+  .bloom{ position:absolute; left:50%; top:6%; transform:translateX(-50%); font-size:32px; opacity:0.12; }
+
+  /* responsive */
+  @media (max-width:880px){
+    .card{grid-template-columns:1fr; padding:22px;}
+    h1{font-size:34px;}
+    .bouquet{width:64%}
+  }
+
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="card" role="region" aria-label="Romantic surprise for Rainy">
+    <div class="left" aria-hidden="true">
+      <!-- Beautiful bouquet artwork (SVG) -->
+      <svg class="bouquet" viewBox="0 0 360 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#fff1f6"/><stop offset="1" stop-color="#fff7fb"/></linearGradient>
+          <linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#ff9ab3"/><stop offset="1" stop-color="#ff5a80"/></linearGradient>
+          <radialGradient id="soft" cx="50%" cy="20%"><stop offset="0" stop-color="rgba(0,0,0,0.06)"/><stop offset="1" stop-color="rgba(0,0,0,0)"/></radialGradient>
+        </defs>
+
+        <rect x="0" y="0" width="360" height="420" rx="26" fill="url(#g1)"/>
+        <g transform="translate(20,18)">
+          <g transform="translate(170,120)">
+            <ellipse rx="54" ry="48" fill="#ffd7a6" />
+            <circle r="24" fill="#ff7aa2" transform="translate(-12,-6)"/>
+            <circle r="16" fill="#ff4d7a" transform="translate(18,2)"/>
+          </g>
+          <g transform="translate(80,86) scale(.95)">
+            <circle cx="0" cy="0" r="28" fill="#ff7aa2"/>
+            <path d="M-12,-4 c10,-12 30,-12 34,0 c-6,14 -22,18 -34,28 z" fill="#ff9ab3"/>
+          </g>
+          <g transform="translate(230,95) scale(.95)">
+            <circle cx="0" cy="0" r="26" fill="#ff4d7a"/>
+            <path d="M-8,-4 c8,-10 24,-10 30,0 c-6,12 -18,16 -30,26 z" fill="#ff7aa0"/>
+          </g>
+          <g transform="translate(120,210)" fill="#79d198" opacity="0.95">
+            <ellipse cx="-60" cy="-6" rx="36" ry="15" transform="rotate(-22)"/>
+            <ellipse cx="64" cy="8" rx="40" ry="14" transform="rotate(14)"/>
+          </g>
+          <g transform="translate(68,260)">
+            <path d="M0,0 q92,72 184,0 l-24,52 q-60,28 -136,0 z" fill="white" stroke="#ffd1e6" stroke-width="1.6"/>
+            <path d="M92,18 c-20,-10 -36,-34 -18,-46 c30,10 40,32 56,56 z" fill="url(#g2)"/>
+            <path d="M132,18 c20,-10 36,-34 18,-46 c-30,10 -40,32 -56,56 z" fill="url(#g2)"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <div class="right">
+      <div class="bloom">✨</div>
+      <span class="ribbon">For Rainy</span>
+      <h1>My dearest Rainy</h1>
+      <div class="small">A whisper, a bouquet, and a song — just for you</div>
+      <p class="lead">Hey <span class="signature">Rainy</span> — I made this little page to bring a warm smile to your day. Close your eyes for a second and imagine a soft melody and flowers just for you.</p>
+
+      <div class="note">Tap anywhere on the page to start the music (mobile browsers often require a tap). If YouTube is blocked where you are, music will not play.</div>
+      <div style="margin-top:14px;font-size:13px;color:#5a3b3f;">— With love ❤️</div>
+    </div>
+
+    <div class="float-layer" id="floatLayer" aria-hidden="true"></div>
+  </div>
+</div>
+
+<!-- Hidden YouTube player (no controls displayed) -->
+<div id="ytplayer" style="display:none"></div>
+
+<script>
+/* ---------- Configuration ---------- */
+const YOUTUBE_VIDEO_ID = "jLytDHZfiIM"; // from your link
+/* ----------------------------------- */
+
+/* Create gentle floating hearts/petals */
+function makeFloat(){
+  const layer = document.getElementById('floatLayer');
+  if(!layer) return;
+  const el = document.createElement('div');
+  el.className = 'float';
+  const size = 10 + Math.random()*28;
+  el.style.width = size + 'px';
+  el.style.height = (size*1.1) + 'px';
+  el.style.left = Math.random()*92 + 'vw';
+  el.style.background = 'linear-gradient(180deg, rgba(255,120,160,0.95), rgba(255,200,220,0.85))';
+  el.style.animationDuration = (6 + Math.random()*7) + 's';
+  el.style.opacity = (0.55 + Math.random()*0.45).toString();
+  layer.appendChild(el);
+  setTimeout(()=> {
+    try{ layer.removeChild(el); }catch(e){}
+  }, (parseFloat(el.style.animationDuration)+1)*1000 + 2000);
+}
+
+/* seed some floats */
+for(let i=0;i<8;i++){ setTimeout(makeFloat, i*160); }
+setInterval(makeFloat, 700);
+
+/* -------------------- YouTube IFrame API -------------------- */
+/* This will create a hidden player and try to autoplay when allowed.
+   If autoplay is blocked, the page will listen for the user's first interaction to start playback.
+*/
+let player;
+function onYouTubeIframeAPIReady(){
+  player = new YT.Player('ytplayer', {
+    height: '0',
+    width: '0',
+    videoId: YOUTUBE_VIDEO_ID,
+    playerVars: {
+      autoplay: 1,
+      controls: 0,
+      rel: 0,
+      modestbranding: 1,
+      iv_load_policy: 3,
+      playsinline: 1
+    },
+    events: {
+      onReady: function(event){
+        // Attempt autoplay with mute to increase chance of starting; then unmute on user interaction.
+        try{
+          event.target.mute();
+          event.target.playVideo();
+        }catch(e){}
+      },
+      onStateChange: function(e){
+        /* no-op */
+      }
+    }
+  });
+}
+
+/* Load the YouTube API script dynamically */
+(function loadYT(){
+  const tag = document.createElement('script');
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+})();
+
+/* Start playback on first user click/tap if not already playing & unmute */
+function startMusicInteractive(){
+  // if player not ready yet, try again shortly
+  if(typeof YT === 'undefined' || !player || typeof player.playVideo !== 'function'){
+    // try to unmute/maybe play later
+    setTimeout(startMusicInteractive, 250);
+    return;
+  }
+  try{
+    // unmute and play
+    player.unMute();
+    player.playVideo();
+  }catch(e){
+    // ignore
+  }
+  // only run once
+  window.removeEventListener('pointerdown', startMusicInteractive);
+  window.removeEventListener('touchstart', startMusicInteractive);
+  window.removeEventListener('click', startMusicInteractive);
+}
+
+/* Register first-interaction listeners so mobile browsers allow sound */
+window.addEventListener('pointerdown', startMusicInteractive);
+window.addEventListener('touchstart', startMusicInteractive);
+window.addEventListener('click', startMusicInteractive);
+
+/* Accessibility: also try to auto-resume if user presses space/enter */
+document.addEventListener('keydown', (e)=>{
+  if(e.key === 'Enter' || e.key === ' '){
+    startMusicInteractive();
+  }
+});
+
+/* Fallback message if YouTube fails (e.g., offline) */
+function showFallbackNotice(){
+  const n = document.createElement('div');
+  n.textContent = "Music is not available (offline or blocked).";
+  n.style.position = 'fixed';
+  n.style.left = '12px';
+  n.style.bottom = '12px';
+  n.style.padding = '8px 12px';
+  n.style.background = 'rgba(255,255,255,0.9)';
+  n.style.borderRadius = '8px';
+  n.style.boxShadow = '0 10px 30px rgba(0,0,0,0.08)';
+  n.style.color = '#6b3b43';
+  document.body.appendChild(n);
+  setTimeout(()=> n.remove(), 6000);
+}
+
+/* If the API is not loaded after a few seconds, show notice when user taps */
+setTimeout(()=> {
+  if(typeof YT === 'undefined'){
+    window.addEventListener('pointerdown', ()=> showFallbackNotice(), { once: true });
+  }
+}, 3500);
+
+</script>
+</body>
+</html>
